@@ -24,8 +24,8 @@
     "@expenses/config": "workspace:*",
     "dependency-cruiser": "^18.9.0",
     "eslint": "^10.16.0",
-    "prettier": "^3.10.1",
-    "turbo": "^2.11.13",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.14",
     "typescript": "~6.0.3"
   }
 }
