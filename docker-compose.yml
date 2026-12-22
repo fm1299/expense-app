@@ -93,7 +93,7 @@ services:
       test: ['CMD', '/bin/sh', '-c', 'test -f /tmp/ready']
 
   mailpit:
-    image: axllent/mailpit:v1.34
+    image: axllent/mailpit:v1.35
     ports:
       - '127.0.0.1:${SMTP_PORT:-1025}:1025'
       - '127.0.0.1:${MAILPIT_UI_PORT:-8025}:8025'
